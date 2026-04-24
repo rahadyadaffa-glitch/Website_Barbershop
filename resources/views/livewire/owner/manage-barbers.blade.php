@@ -190,7 +190,7 @@
                             <div class="w-[1px] bg-zinc-200"></div>
                             <div class="min-w-[120px] flex-shrink-0">
                                 <select wire:model.live="filterYear" class="w-full border-0 bg-transparent text-[10px] font-black uppercase tracking-widest px-4 py-2 focus:ring-0 cursor-pointer">
-                                    @for($y = date('Y'); $y >= 2024; $y--)
+                                    @for($y = date('Y'); $y >= 2026; $y--)
                                         <option value="{{ $y }}">{{ $y }}</option>
                                     @endfor
                                 </select>

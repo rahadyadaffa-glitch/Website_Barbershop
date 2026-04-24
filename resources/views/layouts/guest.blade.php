@@ -77,7 +77,7 @@
     <footer class="bg-white border-t border-zinc-200 py-16">
         <div class="max-w-7xl mx-auto px-8 md:px-16 flex flex-col md:flex-row justify-between items-center gap-8">
             <div class="space-y-2 text-center md:text-left">
-                <p class="text-[10px] font-black text-black uppercase tracking-[0.3em]">© 2024 CLIPFLOW. AUTHENTICATION SECURED.</p>
+                <p class="text-[10px] font-black text-black uppercase tracking-[0.3em]">© 2026 CLIPFLOW. AUTHENTICATION SECURED.</p>
                 <p class="text-[8px] font-bold text-black/60 uppercase tracking-widest">ENCRYPTED WORKSPACE // SYSTEM COORDINATES V.2.0</p>
             </div>
             <div class="flex gap-10">

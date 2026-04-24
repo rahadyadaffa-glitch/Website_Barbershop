@@ -54,7 +54,7 @@ class CustomerChronicle extends Component
 
         return view('livewire.owner.customer-chronicle', [
             'history' => $history,
-            'years' => range(now()->year, 2024),
+            'years' => range(now()->year, 2026),
             'months' => [
                 '01' => 'January', '02' => 'February', '03' => 'March', '04' => 'April',
                 '05' => 'May', '06' => 'June', '07' => 'July', '08' => 'August',

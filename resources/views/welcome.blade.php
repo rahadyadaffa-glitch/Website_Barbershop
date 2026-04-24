@@ -166,7 +166,7 @@
                     href="#">Contact</a>
             </div>
             <p class="font-['Manrope'] text-[10px] uppercase tracking-widest opacity-70">
-                © 2024 Clipflow Precision Barbering.
+                © 2026 Clipflow Precision Barbering.
             </p>
         </div>
     </footer>

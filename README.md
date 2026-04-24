@@ -83,4 +83,4 @@ Clipflow follows a **Brutalist-Modern** aesthetic:
 
 ---
 
-© 2024 Clipflow Precision Barbering. Developed for artisans who flow different.
+© 2026 Clipflow Precision Barbering. Developed for artisans who flow different.

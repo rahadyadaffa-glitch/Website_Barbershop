@@ -97,7 +97,7 @@
     <footer class="bg-white border-t border-zinc-200 py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
             <div class="space-y-2 text-center md:text-left">
-                <p class="text-[10px] font-black text-black uppercase tracking-[0.3em]">© 2024 CLIPFLOW. PRECISION HYGIENE GROUP.</p>
+                <p class="text-[10px] font-black text-black uppercase tracking-[0.3em]">© 2026 CLIPFLOW. PRECISION HYGIENE GROUP.</p>
                 <p class="text-[8px] font-bold text-black/60 uppercase tracking-widest">AUTHENTIC BARBER SYSTEM // ALL COORDINATES SECURED</p>
             </div>
             <div class="flex gap-10">
